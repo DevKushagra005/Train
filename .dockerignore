@@ -1,0 +1,14 @@
+# Exclude everything by default
+*
+
+# Include only these specific files
+!SFT.py
+!CPT.py
+!DPO.py
+!ORPO.py
+!requirements.txt
+!Dockerfile
+
+# Exclude local llama.cpp to prevent it from being copied into the container
+llama.cpp/
+!.dockerignore
